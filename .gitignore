@@ -50,9 +50,3 @@ data/detect_disease/
 *.tar
 *.tar.gz
 *.7z
-
-# Keep config and source code tracked
-!data.yaml
-!requirements.txt
-!training/**
-!app/**
