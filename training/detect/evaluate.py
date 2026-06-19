@@ -9,9 +9,9 @@ from yolo_pipeline import build_eval_parser, evaluate
 
 def main() -> None:
     parser = build_eval_parser(
-        default_data="data.yaml",
-        default_run_name="tomato_detect",
-        description="Evaluate YOLO tomato detection model.",
+        default_data="dataset/data.yaml",
+        default_run_name="tomato_ripeness_detect",
+        description="Evaluate YOLO tomato ripeness detection model.",
     )
     args = parser.parse_args()
     evaluate(ROOT, args)

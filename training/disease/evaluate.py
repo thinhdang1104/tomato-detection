@@ -9,7 +9,7 @@ from yolo_pipeline import build_eval_parser, evaluate
 
 def main() -> None:
     parser = build_eval_parser(
-        default_data="data/detect_disease/data.yaml",
+        default_data="data/data.yaml",
         default_run_name="tomato_disease_detect",
         description="Evaluate YOLO tomato disease detection model.",
     )

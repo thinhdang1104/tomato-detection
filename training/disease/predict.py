@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_SOURCE = str(ROOT / "test" / "images")
+DEFAULT_SOURCE = str(ROOT / "data" / "test" / "images")
 sys.path.insert(0, str(ROOT / "training" / "common"))
 
 from yolo_pipeline import build_predict_parser, predict

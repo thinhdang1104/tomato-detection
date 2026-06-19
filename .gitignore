@@ -38,12 +38,16 @@ runs/
 train/
 valid/
 test/
+data/detect_ripeness/
 data/detect_disease/
+data/legacy_root_export/
+data/raw/
 
 # Model files and checkpoints
 *.pt
 *.onnx
 *.engine
+model_store/
 
 # Compressed datasets
 *.zip
