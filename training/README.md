@@ -125,9 +125,23 @@ pytest tests/smoke/test_smoke_pipeline.py -m "slow or not slow" -q
 ## Streamlit app model selection
 
 - App file: `app/main.py`
-- Supports 2 modes in UI: ripeness and disease.
+- Supports 3 modes in UI: ripeness, disease, and combined (ripeness + disease).
 - Automatically picks newest `best.pt` by task prefix (`tomato_ripeness_detect*` or `tomato_disease_detect*`).
 - Optional environment overrides:
 	- `TOMATO_RIPENESS_MODEL_PATH`
 	- `TOMATO_DISEASE_MODEL_PATH`
 	- `TOMATO_MODEL_PATH` (global override for both modes)
+
+## Report assets from completed training runs
+
+For each run, training logs and charts are saved under `runs/<run_name>/`:
+
+- `results.csv`: per-epoch metrics
+- `results.png`, `BoxPR_curve.png`, `BoxF1_curve.png`: summary plots
+- `confusion_matrix.png`: confusion matrix
+- `args.yaml`: training hyper-parameters used for the run
+
+Suggested run folders used in this project:
+
+- `runs/tomato_ripeness_detect_20260612_gpu`
+- `runs/tomato_disease_detect_20260619_gpu`

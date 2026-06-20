@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['green', 'halfred', 'red']
+
+roboflow:
+  workspace: sai-gon-university-3w9u8
+  project: detecttomato-prb4w
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sai-gon-university-3w9u8/detecttomato-prb4w/dataset/2
